@@ -1,0 +1,19 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Rdata
+*.rds
+*.Rds
+
+# Outputs
+outputs_*/
+PISA_SABDB/
+*.csv
+
+# Stan
+*.rds
+*_files/
+
+# OS
+.DS_Store
